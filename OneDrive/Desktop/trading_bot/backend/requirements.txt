@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+langchain
+langchain-mistralai
+langchain-community
+tavily-python
+yfinance
+pydantic
